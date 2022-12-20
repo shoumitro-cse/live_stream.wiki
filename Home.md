@@ -1,1 +1,1 @@
-Welcome to the live_stream wiki!
+Welcome to the nginx-rtmp-module wiki!
